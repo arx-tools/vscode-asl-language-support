@@ -61,6 +61,10 @@ const COMMAND_DOCS = new Map<string, string>([
   ['setequip', 'Equips or unequips an item.'],
   ['setgroup', 'Sets the group of the entity, which `sendevent -g` and the `isgroup` check use.'],
   ['setinteractivity', 'Sets the interactivity of the entity to `on`, `off` or `hide`.'],
+  [
+    'setshop',
+    "Whether the entity's inventory functions as a `shop` (value `yes`) or not (value `no`). A shop is an inventory where items can only be taken out for gold. See [SHOP_MULTIPLY](https://wiki.arx-libertatis.org/Script:shopmultiply) for info on how to adjust item prices or [SHOP_CATEGORY](https://wiki.arx-libertatis.org/Script:shopcategory) to set which items are accepted in the inventory in shop mode.",
+  ],
   ['setevent', 'Enables or disables an event of the entity. Only the `DISABLE_*` events can be turned off.'],
   ['setmainevent', 'Sets the periodic `main` event of the entity.'],
   ['usemesh', 'Replaces the mesh of the entity.'],

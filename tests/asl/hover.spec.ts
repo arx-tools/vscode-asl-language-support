@@ -21,6 +21,17 @@ void test('describes a command', () => {
   assert.equal(result.end, 11)
 })
 
+void test('describes the shop flag and links the commands of the inventory', () => {
+  const result = hover('SETSHOP YES', 0, 2)
+
+  assert.ok(result)
+  assert.match(result.contents, /items can only be taken out for gold/u)
+  assert.match(result.contents, /Script:shopmultiply/u)
+  assert.match(result.contents, /Script:shopcategory/u)
+  assert.match(result.contents, /SHOP_MULTIPLY/u)
+  assert.match(result.contents, /SHOP_CATEGORY/u)
+})
+
 void test('describes an event', () => {
   const result = hover('ON INIT {', 0, 4)
 
